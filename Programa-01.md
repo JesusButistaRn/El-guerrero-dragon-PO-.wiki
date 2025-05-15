@@ -3,7 +3,7 @@
 1.Primero, nos ubicamos en una carpeta de nuestra computadora donde podamos guardar el programa. Usamos el comando cd para cambiar de directorio
 
 ```
-cd /Users/LENOVO/Desktop/Programacion\ OO/Parcial1/Proyectos
+C:\Users\jevb0\Desktop\PO
 
 ``` 
 2.Usamos el comando mkdir para crear una carpeta llamada Proyecto_01
