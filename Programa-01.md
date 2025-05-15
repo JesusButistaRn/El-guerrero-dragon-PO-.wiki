@@ -17,7 +17,7 @@ cd Proyecto_01
 ```
 vim HelloWorld.java
 ```
--Una vez dentro de vim
+(Una vez dentro de vim)
 
 -Presiona la tecla i para entrar al modo de edición.
 
