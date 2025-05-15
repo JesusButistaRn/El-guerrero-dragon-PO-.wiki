@@ -31,6 +31,7 @@ public class HelloWorld {
 }
 ```
 -Cuando termines, presiona la tecla Esc, y luego escribe :wq para guardar y salir.
+
 4.Para compilar el archivo .java y generar el archivo .class, usa
 
 ```
